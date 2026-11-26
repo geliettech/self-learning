@@ -1,11 +1,12 @@
 import React from 'react'
+import Link from 'next/link'
 
 const NotFoundPage = () => {
   return (
-    <div style={{textAlign: "center", padding: "50px"}}>
-        <h1 style={{fontSize: "3rem", color: "#ff6347"}}>404 Page Not Found</h1>
-        <p style={{ fontSize: "1.2rem"}}>Oops! The page you are looking for does not exist.</p>
-        <a href="/" style={{color: "#42ffca", textDecoration: "underline"}}>Go back to Home</a>
+    <div className="p-8 text-center max-w-md mx-auto">
+        <h1 className="text-3xl font-bold text-red-600">404 Page Not Found</h1>
+        <p className="mt-2 text-lg text-gray-700">Oops! The page you are looking for does not exist.</p>
+        <Link href="/" className="mt-4 inline-block text-blue-600 hover:underline">Go back to Home</Link>
     </div>
   )
 }

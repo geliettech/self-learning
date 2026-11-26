@@ -29,9 +29,9 @@ export default function RootLayout({
         
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased py-4`}
       >
-        <div>
+        <div className="flex justify-center gap-5">
           <Link href={"/"}>Home</Link>
           <Link href={"/about"}>About</Link>
           <Link href={"/contact"}>Contact</Link>

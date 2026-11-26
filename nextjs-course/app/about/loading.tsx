@@ -2,7 +2,9 @@ import React from 'react'
 
 const LoadingState = () => {
   return (
-    <div><h1>Loading...</h1></div>
+    <div className="p-8 text-center">
+      <h1 className="text-lg font-medium text-gray-600">Loading...</h1>
+    </div>
   )
 }
 

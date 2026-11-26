@@ -7,8 +7,8 @@ const Contact = async () => {
   const posts = await response.json();
   console.log(posts);
   return (
-    <div>
-      Contact Page
+    <div className="p-8 max-w-2xl mx-auto">
+      <h1 className="text-2xl font-bold mb-4">Contact Page</h1>
       <ButtonComponent />
     </div>
   );
